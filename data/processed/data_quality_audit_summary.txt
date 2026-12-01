@@ -1,8 +1,8 @@
 Kalimati Saathi Data Quality Audit
 ============================================================
-Total rows: 385533
-Unique BS dates: 4612
-Latest BS date by sort_date: मङ्सिर १४, २०८३
+Total rows: 385650
+Unique BS dates: 4613
+Latest BS date by sort_date: मङ्सिर १५, २०८३
 Rows on latest BS date: 117
 
 History confidence summary
@@ -11,11 +11,11 @@ History confidence summary
    low_confidence_historical  21233
 medium_confidence_historical  12474
          stronger_historical 325763
-                current_live  26063
+                current_live  26180
 
 Null summary
 ------------------------------------------------------------
-requested_date_ad: 22670
+requested_date_ad: 22787
 fetched_at_utc: 0
 scrape_date_bs: 0
 commodity: 0
@@ -39,11 +39,11 @@ Rows with zero/negative min|max|avg: 137
 Unit distribution (all history)
 ------------------------------------------------------------
       unit   rows
-      केजी 375098
-     दर्जन   4770
-प्रति गोटा   4407
+      केजी 375211
+     दर्जन   4772
+प्रति गोटा   4408
  प्रति वटा    646
-    के‍.जी    612
+    के‍.जी    613
 
 Unit distribution (latest date)
 ------------------------------------------------------------
