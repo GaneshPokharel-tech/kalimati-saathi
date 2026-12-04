@@ -1,12 +1,12 @@
 {
-  "scrape_ran_at_utc": "2026-12-02T22:44:50.146804+00:00",
+  "scrape_ran_at_utc": "2026-12-04T02:00:39.882798+00:00",
   "requested_date_ad": null,
   "requested_mode": "latest_page",
-  "returned_bs_date": "मङ्सिर १७, २०८३",
-  "row_count": 0,
-  "wrote_outputs": false,
-  "history_rows_after_run": 385650,
-  "daily_csv_updated": false,
-  "history_updated": false,
-  "status": "no_data"
+  "returned_bs_date": "मङ्सिर १८, २०८३",
+  "row_count": 117,
+  "wrote_outputs": true,
+  "history_rows_after_run": 385767,
+  "daily_csv_updated": true,
+  "history_updated": true,
+  "status": "saved"
 }

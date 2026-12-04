@@ -1,10 +1,10 @@
 # Kalimati Market Brief
 
-- Latest saved BS date: **मङ्सिर १५, २०८३**
-- Latest saved AD date: **2026-12-01**
+- Latest saved BS date: **मङ्सिर १८, २०८३**
+- Latest saved AD date: **2026-12-04**
 - Latest date confidence band: **current_live**
 - Total items: **117**
-- Average market price: **Rs. 183.15**
+- Average market price: **Rs. 184.00**
 
 ## Historical confidence notes
 
@@ -17,7 +17,7 @@
 - low_confidence_historical: **21233** rows
 - medium_confidence_historical: **12474** rows
 - stronger_historical: **325763** rows
-- current_live: **26180** rows
+- current_live: **26297** rows
 
 ## Daily highlights
 
@@ -32,7 +32,7 @@
 - सिताके च्याउ (केजी): Rs. 900.00
 - पुदीना (केजी): Rs. 650.00
 - अंगुर(कालो) (केजी): Rs. 550.00
-- खु्र्सानी सुकेको (केजी): Rs. 533.33
+- खु्र्सानी सुकेको (केजी): Rs. 531.67
 - अंगुर(हरियो) (केजी): Rs. 450.00
 - स्ट्रबेरी भुईऐसेलु (केजी): Rs. 450.00
 - सेलरी (केजी): Rs. 450.00
@@ -43,23 +43,23 @@
 - Spike: तरबुजा(पाटे) (केजी) | current Rs. 233.33 | 7-day median Rs. 37.50 | change 522.21% | confidence stronger_historical
 - Spike: नासपाती(लोकल) (केजी) | current Rs. 275.00 | 7-day median Rs. 95.00 | change 189.47% | confidence current_live
 - Spike: सुकेको प्याज (चाइनिज) (केजी) | current Rs. 122.50 | 7-day median Rs. 62.50 | change 96.00% | confidence stronger_historical
-- Spike: अंगुर(हरियो) (केजी) | current Rs. 450.00 | 7-day median Rs. 260.00 | change 73.08% | confidence current_live
 - Spike: बन्दा(तराई) (केजी) | current Rs. 35.00 | 7-day median Rs. 25.00 | change 40.00% | confidence current_live
-- Drop: काउली तराई (केजी) | current Rs. 18.13 | 7-day median Rs. 35.00 | change -48.20% | confidence current_live
-- Drop: काउली स्थानिय (केजी) | current Rs. 27.00 | 7-day median Rs. 45.00 | change -40.00% | confidence current_live
-- Drop: घिउ सिमी(हाइब्रीड) (केजी) | current Rs. 78.00 | 7-day median Rs. 110.00 | change -29.09% | confidence current_live
+- Spike: स्याउ(झोले) (केजी) | current Rs. 290.00 | 7-day median Rs. 215.00 | change 34.88% | confidence current_live
 - Drop: आँप(कलकत्ते) (केजी) | current Rs. 135.00 | 7-day median Rs. 190.00 | change -28.95% | confidence stronger_historical
 - Drop: छ्यापी हरियो (केजी) | current Rs. 125.00 | 7-day median Rs. 175.00 | change -28.57% | confidence current_live
+- Drop: मौसम (केजी) | current Rs. 125.00 | 7-day median Rs. 175.00 | change -28.57% | confidence current_live
+- Drop: खुर्सानी हरियो(लाम्चो) (केजी) | current Rs. 55.00 | 7-day median Rs. 71.67 | change -23.26% | confidence current_live
+- Drop: गोलभेडा सानो(तराई) (केजी) | current Rs. 35.50 | 7-day median Rs. 45.50 | change -21.98% | confidence current_live
 
 ## Top forecast watchlist
 
-- Upward reversion: च्याउ(कन्य) (केजी) | latest Rs. 200.00 | baseline forecast Rs. 280.00 | delta 80.00 | confidence current_live
-- Upward reversion: छ्यापी हरियो (केजी) | latest Rs. 125.00 | baseline forecast Rs. 175.00 | delta 50.00 | confidence current_live
-- Upward reversion: अम्बा (केजी) | latest Rs. 215.00 | baseline forecast Rs. 250.00 | delta 35.00 | confidence current_live
-- Upward reversion: ब्रोकाउली (केजी) | latest Rs. 80.00 | baseline forecast Rs. 110.00 | delta 30.00 | confidence current_live
-- Upward reversion: च्याउ(डल्ले) (केजी) | latest Rs. 325.00 | baseline forecast Rs. 350.00 | delta 25.00 | confidence current_live
-- Downward reversion: सजिवन (केजी) | latest Rs. 275.00 | baseline forecast Rs. 225.00 | delta -50.00 | confidence current_live
-- Downward reversion: खुर्सानी हरियो(अकबरे) (केजी) | latest Rs. 325.00 | baseline forecast Rs. 300.00 | delta -25.00 | confidence current_live
-- Downward reversion: सुन्तला(नेपाली) (केजी) | latest Rs. 115.00 | baseline forecast Rs. 105.00 | delta -10.00 | confidence current_live
-- Downward reversion: अदुवा (केजी) | latest Rs. 95.00 | baseline forecast Rs. 90.00 | delta -5.00 | confidence current_live
-- Downward reversion: सुन्तला(भारतीय) (केजी) | latest Rs. 110.00 | baseline forecast Rs. 105.00 | delta -5.00 | confidence current_live
+- Upward reversion: मौसम (केजी) | latest Rs. 125.00 | baseline forecast Rs. 175.00 | delta 50.00 | confidence current_live
+- Upward reversion: शरीफा (के‍.जी) | latest Rs. 225.00 | baseline forecast Rs. 250.00 | delta 25.00 | confidence current_live
+- Upward reversion: खुर्सानी हरियो(बुलेट) (केजी) | latest Rs. 77.50 | baseline forecast Rs. 95.00 | delta 17.50 | confidence current_live
+- Upward reversion: घिउ सिमी(हाइब्रीड) (केजी) | latest Rs. 77.50 | baseline forecast Rs. 95.00 | delta 17.50 | confidence current_live
+- Upward reversion: घिउ सिमी(लोकल) (केजी) | latest Rs. 77.50 | baseline forecast Rs. 95.00 | delta 17.50 | confidence current_live
+- Downward reversion: खुर्सानी हरियो(अकबरे) (केजी) | latest Rs. 350.00 | baseline forecast Rs. 312.50 | delta -37.50 | confidence current_live
+- Downward reversion: रायो साग (केजी) | latest Rs. 85.00 | baseline forecast Rs. 65.00 | delta -20.00 | confidence current_live
+- Downward reversion: तितो करेला (केजी) | latest Rs. 95.00 | baseline forecast Rs. 85.00 | delta -10.00 | confidence current_live
+- Downward reversion: परवर(लोकल) (केजी) | latest Rs. 95.00 | baseline forecast Rs. 85.00 | delta -10.00 | confidence current_live
+- Downward reversion: सुन्तला(नेपाली) (केजी) | latest Rs. 115.00 | baseline forecast Rs. 110.00 | delta -5.00 | confidence current_live
