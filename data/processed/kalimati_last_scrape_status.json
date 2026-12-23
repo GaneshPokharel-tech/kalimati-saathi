@@ -1,11 +1,11 @@
 {
-  "scrape_ran_at_utc": "2026-12-22T07:34:30.387232+00:00",
+  "scrape_ran_at_utc": "2026-12-23T07:17:03.486425+00:00",
   "requested_date_ad": null,
   "requested_mode": "latest_page",
-  "returned_bs_date": "पुस ०७, २०८३",
-  "row_count": 115,
+  "returned_bs_date": "पुस ०८, २०८३",
+  "row_count": 113,
   "wrote_outputs": true,
-  "history_rows_after_run": 387721,
+  "history_rows_after_run": 387834,
   "daily_csv_updated": true,
   "history_updated": true,
   "status": "saved"
