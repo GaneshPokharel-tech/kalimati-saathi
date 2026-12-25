@@ -1,10 +1,10 @@
 # Kalimati Market Brief
 
-- Latest saved BS date: **पुस ०९, २०८३**
-- Latest saved AD date: **2026-12-24**
+- Latest saved BS date: **पुस १०, २०८३**
+- Latest saved AD date: **2026-12-25**
 - Latest date confidence band: **current_live**
-- Total items: **114**
-- Average market price: **Rs. 181.75**
+- Total items: **115**
+- Average market price: **Rs. 184.01**
 
 ## Historical confidence notes
 
@@ -17,13 +17,13 @@
 - low_confidence_historical: **21233** rows
 - medium_confidence_historical: **12474** rows
 - stronger_historical: **325763** rows
-- current_live: **28478** rows
+- current_live: **28593** rows
 
 ## Daily highlights
 
 - Most expensive: **पार्सले** (केजी) at **Rs. 1900.00**
 - Cheapest: **स्कूस** (केजी) at **Rs. 21.25**
-- Widest spread: **माछा सुकेको** (केजी) with spread **Rs. 200.00**
+- Widest spread: **सिताके च्याउ** (केजी) with spread **Rs. 200.00**
 
 ## Top 10 expensive items
 
@@ -32,34 +32,34 @@
 - सिताके च्याउ (केजी): Rs. 900.00
 - पुदीना (केजी): Rs. 550.00
 - खु्र्सानी सुकेको (केजी): Rs. 531.67
+- खुर्सानी हरियो(अकबरे) (केजी): Rs. 450.00
 - अंगुर(कालो) (केजी): Rs. 450.00
 - ड्रागन फ्रुट(नेपाली) (केजी): Rs. 450.00
-- च्याउ(डल्ले) (केजी): Rs. 440.00
+- च्याउ(डल्ले) (केजी): Rs. 425.00
 - ताजा माछा(रहु) (केजी): Rs. 355.00
-- अनार (केजी): Rs. 350.00
 
 ## Top anomaly watchlist
 
 - Spike: तरबुजा(पाटे) (केजी) | current Rs. 233.33 | 7-day median Rs. 37.50 | change 522.21% | confidence stronger_historical
 - Spike: नासपाती(लोकल) (केजी) | current Rs. 275.00 | 7-day median Rs. 95.00 | change 189.47% | confidence current_live
-- Spike: बरेला (केजी) | current Rs. 112.50 | 7-day median Rs. 55.00 | change 104.55% | confidence current_live
+- Spike: बरेला (केजी) | current Rs. 110.00 | 7-day median Rs. 55.00 | change 100.00% | confidence current_live
 - Spike: सुकेको प्याज (चाइनिज) (केजी) | current Rs. 122.50 | 7-day median Rs. 62.50 | change 96.00% | confidence stronger_historical
-- Spike: फर्सी हरियो(लाम्चो) (केजी) | current Rs. 52.50 | 7-day median Rs. 35.00 | change 50.00% | confidence current_live
+- Spike: फर्सी हरियो(लाम्चो) (केजी) | current Rs. 55.00 | 7-day median Rs. 35.00 | change 57.14% | confidence current_live
 - Drop: आँप(कलकत्ते) (केजी) | current Rs. 135.00 | 7-day median Rs. 190.00 | change -28.95% | confidence stronger_historical
-- Drop: प्याज हरियो (केजी) | current Rs. 100.00 | 7-day median Rs. 125.00 | change -20.00% | confidence current_live
+- Drop: च्याउ(कन्य) (केजी) | current Rs. 225.00 | 7-day median Rs. 297.50 | change -24.37% | confidence current_live
 - Drop: सलगम (केजी) | current Rs. 45.00 | 7-day median Rs. 52.50 | change -14.29% | confidence current_live
-- Drop: घिरौला (केजी) | current Rs. 110.00 | 7-day median Rs. 125.00 | change -12.00% | confidence current_live
-- Drop: चुकुन्दर (केजी) | current Rs. 75.00 | 7-day median Rs. 85.00 | change -11.76% | confidence current_live
+- Drop: आलु रातो(भारतीय) (केजी) | current Rs. 28.17 | 7-day median Rs. 32.83 | change -14.19% | confidence current_live
+- Drop: प्याज सुकेको (भारतीय) (केजी) | current Rs. 50.00 | 7-day median Rs. 57.50 | change -13.04% | confidence current_live
 
 ## Top forecast watchlist
 
-- Upward reversion: प्याज हरियो (केजी) | latest Rs. 100.00 | baseline forecast Rs. 125.00 | delta 25.00 | confidence current_live
-- Upward reversion: स्याउ(जुम्ला) (केजी) | latest Rs. 275.00 | baseline forecast Rs. 300.00 | delta 25.00 | confidence current_live
-- Upward reversion: च्याउ(कन्य) (केजी) | latest Rs. 277.50 | baseline forecast Rs. 297.50 | delta 20.00 | confidence current_live
-- Upward reversion: घिरौला (केजी) | latest Rs. 110.00 | baseline forecast Rs. 125.00 | delta 15.00 | confidence current_live
-- Upward reversion: च्याउ(डल्ले) (केजी) | latest Rs. 440.00 | baseline forecast Rs. 450.00 | delta 10.00 | confidence current_live
-- Downward reversion: बरेला (केजी) | latest Rs. 112.50 | baseline forecast Rs. 55.00 | delta -57.50 | confidence current_live
-- Downward reversion: मटरकोशा (केजी) | latest Rs. 110.00 | baseline forecast Rs. 90.00 | delta -20.00 | confidence current_live
-- Downward reversion: फर्सी हरियो(लाम्चो) (केजी) | latest Rs. 52.50 | baseline forecast Rs. 35.00 | delta -17.50 | confidence current_live
-- Downward reversion: हरियो फर्सी(डल्लो) (केजी) | latest Rs. 52.50 | baseline forecast Rs. 35.00 | delta -17.50 | confidence current_live
-- Downward reversion: स्थानीय काउली(ज्यापु) (केजी) | latest Rs. 85.00 | baseline forecast Rs. 68.33 | delta -16.67 | confidence current_live
+- Upward reversion: च्याउ(कन्य) (केजी) | latest Rs. 225.00 | baseline forecast Rs. 280.00 | delta 55.00 | confidence current_live
+- Upward reversion: च्याउ(डल्ले) (केजी) | latest Rs. 425.00 | baseline forecast Rs. 440.00 | delta 15.00 | confidence current_live
+- Upward reversion: गान्टे मूला (केजी) | latest Rs. 90.00 | baseline forecast Rs. 100.00 | delta 10.00 | confidence current_live
+- Upward reversion: मकै बोडी (केजी) | latest Rs. 70.00 | baseline forecast Rs. 75.00 | delta 5.00 | confidence current_live
+- Upward reversion: आलु रातो(भारतीय) (केजी) | latest Rs. 28.17 | baseline forecast Rs. 32.67 | delta 4.50 | confidence current_live
+- Downward reversion: बरेला (केजी) | latest Rs. 110.00 | baseline forecast Rs. 55.00 | delta -55.00 | confidence current_live
+- Downward reversion: फर्सी हरियो(लाम्चो) (केजी) | latest Rs. 55.00 | baseline forecast Rs. 35.00 | delta -20.00 | confidence current_live
+- Downward reversion: भन्टा डल्लो (केजी) | latest Rs. 85.00 | baseline forecast Rs. 65.00 | delta -20.00 | confidence current_live
+- Downward reversion: हरियो फर्सी(डल्लो) (केजी) | latest Rs. 55.00 | baseline forecast Rs. 35.00 | delta -20.00 | confidence current_live
+- Downward reversion: काक्रो(लोकलक्रस) (केजी) | latest Rs. 125.00 | baseline forecast Rs. 110.00 | delta -15.00 | confidence current_live
