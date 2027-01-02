@@ -1,10 +1,10 @@
 # Kalimati Market Brief
 
-- Latest saved BS date: **पुस १७, २०८३**
-- Latest saved AD date: **2027-01-01**
+- Latest saved BS date: **पुस १८, २०८३**
+- Latest saved AD date: **2027-01-02**
 - Latest date confidence band: **current_live**
 - Total items: **115**
-- Average market price: **Rs. 175.68**
+- Average market price: **Rs. 174.37**
 
 ## Historical confidence notes
 
@@ -17,12 +17,12 @@
 - low_confidence_historical: **21233** rows
 - medium_confidence_historical: **12474** rows
 - stronger_historical: **325763** rows
-- current_live: **29405** rows
+- current_live: **29520** rows
 
 ## Daily highlights
 
 - Most expensive: **पार्सले** (केजी) at **Rs. 1800.00**
-- Cheapest: **बन्दा(लोकल)** (केजी) at **Rs. 20.83**
+- Cheapest: **बन्दा(लोकल)** (केजी) at **Rs. 21.25**
 - Widest spread: **सिताके च्याउ** (केजी) with spread **Rs. 200.00**
 
 ## Top 10 expensive items
@@ -35,8 +35,8 @@
 - खुर्सानी हरियो(अकबरे) (केजी): Rs. 450.00
 - अंगुर(कालो) (केजी): Rs. 450.00
 - ड्रागन फ्रुट(नेपाली) (केजी): Rs. 450.00
-- च्याउ(डल्ले) (केजी): Rs. 375.00
 - ताजा माछा(रहु) (केजी): Rs. 355.00
+- अनार (केजी): Rs. 350.00
 
 ## Top anomaly watchlist
 
@@ -45,21 +45,21 @@
 - Spike: स्कूस (केजी) | current Rs. 55.00 | 7-day median Rs. 21.25 | change 158.82% | confidence current_live
 - Spike: सुकेको प्याज (चाइनिज) (केजी) | current Rs. 122.50 | 7-day median Rs. 62.50 | change 96.00% | confidence stronger_historical
 - Spike: ग्याठ कोबी (केजी) | current Rs. 75.00 | 7-day median Rs. 45.00 | change 66.67% | confidence current_live
+- Drop: काउली स्थानिय (केजी) | current Rs. 30.00 | 7-day median Rs. 45.00 | change -33.33% | confidence current_live
 - Drop: काक्रो(लोकलक्रस) (केजी) | current Rs. 78.33 | 7-day median Rs. 116.00 | change -32.47% | confidence current_live
 - Drop: आँप(कलकत्ते) (केजी) | current Rs. 135.00 | 7-day median Rs. 190.00 | change -28.95% | confidence stronger_historical
+- Drop: काक्रो(लोकल) (केजी) | current Rs. 63.00 | 7-day median Rs. 88.00 | change -28.41% | confidence current_live
 - Drop: काक्रो(हाइब्रीड) (केजी) | current Rs. 40.00 | 7-day median Rs. 55.00 | change -27.27% | confidence current_live
-- Drop: च्याउ(कन्य) (केजी) | current Rs. 135.00 | 7-day median Rs. 182.50 | change -26.03% | confidence current_live
-- Drop: काक्रो(लोकल) (केजी) | current Rs. 75.00 | 7-day median Rs. 100.00 | change -25.00% | confidence current_live
 
 ## Top forecast watchlist
 
-- Upward reversion: मेथीको साग (केजी) | latest Rs. 155.00 | baseline forecast Rs. 175.00 | delta 20.00 | confidence current_live
-- Upward reversion: पालूगो साग (केजी) | latest Rs. 155.00 | baseline forecast Rs. 175.00 | delta 20.00 | confidence current_live
+- Upward reversion: किवि (केजी) | latest Rs. 275.00 | baseline forecast Rs. 300.00 | delta 25.00 | confidence current_live
+- Upward reversion: हरियो धनिया (केजी) | latest Rs. 102.00 | baseline forecast Rs. 125.00 | delta 23.00 | confidence current_live
 - Upward reversion: चमसूरको साग (केजी) | latest Rs. 155.00 | baseline forecast Rs. 175.00 | delta 20.00 | confidence current_live
+- Upward reversion: मेथीको साग (केजी) | latest Rs. 155.00 | baseline forecast Rs. 175.00 | delta 20.00 | confidence current_live
 - Upward reversion: सौफको साग (केजी) | latest Rs. 155.00 | baseline forecast Rs. 175.00 | delta 20.00 | confidence current_live
-- Upward reversion: काक्रो(हाइब्रीड) (केजी) | latest Rs. 40.00 | baseline forecast Rs. 55.00 | delta 15.00 | confidence current_live
-- Downward reversion: घिउ सिमी(राजमा) (केजी) | latest Rs. 190.00 | baseline forecast Rs. 147.50 | delta -42.50 | confidence current_live
-- Downward reversion: रुख टमाटर (केजी) | latest Rs. 162.50 | baseline forecast Rs. 125.00 | delta -37.50 | confidence current_live
+- Downward reversion: रुख टमाटर (केजी) | latest Rs. 175.00 | baseline forecast Rs. 125.00 | delta -50.00 | confidence current_live
+- Downward reversion: घिउ सिमी(राजमा) (केजी) | latest Rs. 190.00 | baseline forecast Rs. 150.00 | delta -40.00 | confidence current_live
 - Downward reversion: स्कूस (केजी) | latest Rs. 55.00 | baseline forecast Rs. 21.25 | delta -33.75 | confidence current_live
-- Downward reversion: ग्याठ कोबी (केजी) | latest Rs. 75.00 | baseline forecast Rs. 45.00 | delta -30.00 | confidence current_live
-- Downward reversion: भेडे खु्र्सानी (केजी) | latest Rs. 110.00 | baseline forecast Rs. 95.00 | delta -15.00 | confidence current_live
+- Downward reversion: खुर्सानी हरियो(माछे) (केजी) | latest Rs. 110.00 | baseline forecast Rs. 97.50 | delta -12.50 | confidence current_live
+- Downward reversion: भेडे खु्र्सानी (केजी) | latest Rs. 110.00 | baseline forecast Rs. 97.50 | delta -12.50 | confidence current_live
